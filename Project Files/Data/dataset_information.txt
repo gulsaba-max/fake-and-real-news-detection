@@ -1,0 +1,18 @@
+Dataset: Fake and Real News Dataset
+Source: Kaggle, dataset by clmentbisaillon
+URL: https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset
+
+Files: Fake.csv and True.csv. The source archive has 23,537 fake records and
+21,417 real records. Each source file contains title, text, subject, and date.
+The model uses title and text, combines them, and assigns the source file's
+class as the label (fake=0; real=1).
+
+The training pipeline removes empty/short cleaned articles and duplicate
+combined article text, then uses a stratified 70% training, 15% validation,
+and 15% held-out test split. Exact usable row counts are written to
+Models/model_metadata.json after training.
+
+The dataset is associated with political news from 2016-2017. Its source
+labels and writing patterns may contain bias or leakage and do not prove
+factual truth. The dataset is not redistributed in the code repository;
+download it from the cited Kaggle source and place Fake.csv and True.csv here.
