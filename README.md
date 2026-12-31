@@ -10,7 +10,7 @@ The repository keeps the application and code separate from the course report:
 From `Project Files/`, install the dependencies and start the app:
 
 ```powershell
-python -m pip install -r requirements.txt
+python -m pip install -r ..\requirements.txt
 streamlit run app.py
 ```
 
